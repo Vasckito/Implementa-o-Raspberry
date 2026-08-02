@@ -1,0 +1,11 @@
+{
+  "device_id": "baffe841a31b40ec83f193eae1062b74",
+  "api_key": "1111",
+  "server_url": "http://10.240.133.125:8000/api/v3/secure",
+  "assigned_task": "obdetection",
+  "auto_update": true,
+  "sync_interval_seconds": 300,
+  "model_storage_dir": "/home/vasco/tese/modelo1/models",
+  "active_model_file": "/home/vasco/tese/modelo1/active_model.json",
+  "log_path": "/home/vasco/tese/modelo1/logs/sync.log"
+}

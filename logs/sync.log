@@ -1,0 +1,2 @@
+2026-06-05 18:44:36,035 | INFO | Requesting remote assignment: http://TEU_SERVIDOR:8000/api/v3/secure/devices/O_TEU_APPID/assigned-model
+2026-06-05 19:44:25,235 | INFO | Requesting remote assignment: http://10.240.133.125:8000/api/v3/secure/devices/baffe841a31b40ec83f193eae1062b74/assigned-model

@@ -1,0 +1,18 @@
+{
+  "model_root": "/home/vasco/tese/modelo1/models/yolo_vine_v1",
+  "active_manifest": "/home/vasco/tese/modelo1/models/yolo_vine_v1/manifest.json",
+  "labels_path": "/home/vasco/tese/modelo1/models/yolo_vine_v1/labels.json",
+  "save_logs": true,
+  "log_path": "/home/vasco/tese/modelo1/logs/inference.log",
+  "show_preview": true,
+  "camera": {
+    "type": "picamera2",
+    "resolution": [640, 480],
+    "format": "RGB888"
+  },
+  "inference": {
+    "conf": 0.80,
+    "iou": 0.45,
+    "imgsz": 640
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model_id": "yolo_vine",
+  "version": "1.0.0",
+  "task": "object_detection",
+  "backend": "ncnn",
+  "weights_path": "weights/model_ncnn_model",
+  "input_size": [640, 640],
+  "class_names": ["leaf", "symptom"],
+  "confidence_default": 0.5,
+  "iou_default": 0.45,
+  "image_format": "RGB",
+  "source_type": "picamera2",
+  "camera_resolution": [640, 480],
+  "status": "stable",
+  "log_path": "/home/vasco/tese/modelo1/logs/inference.log"
+}
