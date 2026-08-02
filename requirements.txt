@@ -1,0 +1,4 @@
+ultralytics
+ncnn
+requests
+pytest

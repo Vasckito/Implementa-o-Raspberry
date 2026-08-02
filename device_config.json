@@ -2,10 +2,26 @@
   "device_id": "baffe841a31b40ec83f193eae1062b74",
   "api_key": "1111",
   "server_url": "http://10.240.133.125:8000/api/v3/secure",
+  "results_endpoint": "http://10.240.133.125:8000/api/v3/secure/devices/baffe841a31b40ec83f193eae1062b74/results",
   "assigned_task": "obdetection",
   "auto_update": true,
   "sync_interval_seconds": 300,
-  "model_storage_dir": "/home/vasco/tese/modelo1/models",
-  "active_model_file": "/home/vasco/tese/modelo1/active_model.json",
-  "log_path": "/home/vasco/tese/modelo1/logs/sync.log"
+  "model_storage_dir": "/home/vasco/tese/modelo2/models",
+  "active_model_file": "/home/vasco/tese/modelo2/active_model.json",
+  "log_path": "/home/vasco/tese/modelo2/logs/sync.log",
+  "cycle_log_path": "/home/vasco/tese/modelo2/logs/cycle.log",
+  "runs_dir": "/home/vasco/tese/modelo2/runs",
+  "pending_uploads_dir": "/home/vasco/tese/modelo2/pending_uploads",
+  "upload_timeout_seconds": 10,
+  "session": {
+    "duration_seconds": 60,
+    "max_frames": null
+  },
+  "power": {
+    "mode": "shutdown_only",
+    "enabled": false,
+    "dry_run": true,
+    "interval_minutes": 30,
+    "rtc_device": "rtc0"
+  }
 }

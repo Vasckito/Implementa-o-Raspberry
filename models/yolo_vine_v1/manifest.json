@@ -12,5 +12,5 @@
   "source_type": "picamera2",
   "camera_resolution": [640, 480],
   "status": "stable",
-  "log_path": "/home/vasco/tese/modelo1/logs/inference.log"
+  "log_path": "/home/vasco/tese/modelo2/logs/inference.log"
 }

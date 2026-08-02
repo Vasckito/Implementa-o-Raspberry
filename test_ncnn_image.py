@@ -2,8 +2,8 @@ from ultralytics import YOLO
 import cv2
 from pathlib import Path
 
-image_path = Path("/home/vasco/tese/modelo1/image.jpg")
-model_path = "/home/vasco/tese/modelo1/models/yolo_vine_v1/weights/model_ncnn_model"
+image_path = Path("/home/vasco/tese/modelo2/image.jpg")
+model_path = "/home/vasco/tese/modelo2/models/yolo_vine_v1/weights/model_ncnn_model"
 
 print("image exists:", image_path.exists())
 img = cv2.imread(str(image_path))

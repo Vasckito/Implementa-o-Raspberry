@@ -1,0 +1,18 @@
+[Unit]
+Description=Ciclo autonomo de inferencia (tese - deteccao em vinha)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=vasco
+Group=vasco
+WorkingDirectory=/home/vasco/tese/modelo2
+ExecStart=/home/vasco/tese/modelo2/venv/bin/python /home/vasco/tese/modelo2/run_cycle.py
+# A camara pode demorar a inicializar depois do arranque a frio.
+TimeoutStartSec=900
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

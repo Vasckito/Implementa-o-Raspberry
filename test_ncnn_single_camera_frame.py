@@ -2,8 +2,8 @@ import cv2
 from picamera2 import Picamera2
 from ultralytics import YOLO
 
-MODEL_PATH = "/home/vasco/tese/modelo1/models/yolo_vine_v1/weights/model_ncnn_model"
-OUT_IMG = "/home/vasco/tese/modelo1/single_camera_frame.jpg"
+MODEL_PATH = "/home/vasco/tese/modelo2/models/yolo_vine_v1/weights/model_ncnn_model"
+OUT_IMG = "/home/vasco/tese/modelo2/single_camera_frame.jpg"
 
 picam2 = Picamera2()
 picam2.preview_configuration.main.size = (640, 480)
